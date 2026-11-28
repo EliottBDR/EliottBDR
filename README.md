@@ -13,7 +13,7 @@
 </p>
 
 <h3 align="center">
-  <a href="https://eliottbdr.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="www.linkedin.com/in/eliottboudier">LinkedIn</a>
+  <a href="https://eliottbdr.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/eliottboudier">LinkedIn</a>
 </h3>
 
 <h1 align="center">Stack</h1>
