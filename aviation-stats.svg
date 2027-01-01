@@ -28,7 +28,7 @@
 <rect width="880" height="500" rx="14" fill="url(#vignette)"/>
 <circle class="live" cx="30" cy="29" r="4" fill="#3dff9a" filter="url(#glow)"/>
 <text x="42" y="34" font-size="13" font-weight="bold" class="hi">ATC RADAR // @EliottBDR</text>
-<text x="856" y="34" font-size="10" text-anchor="end" class="dim">UPDATED 2026-12-31 22:53Z</text>
+<text x="856" y="34" font-size="10" text-anchor="end" class="dim">UPDATED 2027-01-01 04:10Z</text>
 <line x1="24" y1="46" x2="856" y2="46" stroke="#16402b"/>
 <circle cx="250" cy="262" r="196" fill="#07110c" stroke="#1d5c3a" stroke-width="1.5"/>
 <circle cx="250" cy="262" r="44.6" fill="none" stroke="#1d5c3a" stroke-width="0.8" stroke-dasharray="2 4" opacity="0.8"/>
@@ -119,52 +119,52 @@
 </g>
 <rect x="247.5" y="259.5" width="5" height="5" fill="#3dff9a" filter="url(#glow)"/>
 <g>
-<circle cx="168.57" cy="314.88" r="4" fill="none" stroke="#8b949e" stroke-width="1.2" opacity="0"><animate attributeName="r" values="4;18;18" keyTimes="0;0.2;1" dur="10.00s" begin="-3.417s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.2;1" dur="10.00s" begin="-3.417s" repeatCount="indefinite"/></circle>
-<line x1="168.57" y1="314.88" x2="167.04" y2="303.99" stroke="#8b949e" stroke-width="1" opacity="0.6"/>
-<circle cx="169.55" cy="321.81" r="1.7" fill="#8b949e" opacity="0.5"/>
-<circle cx="170.38" cy="327.75" r="1.4" fill="#8b949e" opacity="0.35"/>
-<circle cx="171.22" cy="333.69" r="1.1" fill="#8b949e" opacity="0.2"/>
-<circle cx="168.57" cy="314.88" r="3.6" fill="#8b949e" opacity="0.4" filter="url(#glow)"><animate attributeName="opacity" values="1;0.4;0.4" keyTimes="0;0.6;1" dur="10.00s" begin="-3.417s" repeatCount="indefinite"/></circle>
-<text x="159.6" y="313.9" font-size="10" font-weight="bold" text-anchor="end" class="txt">TES187</text>
-<text x="159.6" y="324.9" font-size="8" text-anchor="end" class="dim">13D</text>
+<circle cx="168.23" cy="315.10" r="4" fill="none" stroke="#8b949e" stroke-width="1.2" opacity="0"><animate attributeName="r" values="4;18;18" keyTimes="0;0.2;1" dur="10.00s" begin="-3.417s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.2;1" dur="10.00s" begin="-3.417s" repeatCount="indefinite"/></circle>
+<line x1="168.23" y1="315.10" x2="166.70" y2="304.21" stroke="#8b949e" stroke-width="1" opacity="0.6"/>
+<circle cx="169.20" cy="322.04" r="1.7" fill="#8b949e" opacity="0.5"/>
+<circle cx="170.04" cy="327.98" r="1.4" fill="#8b949e" opacity="0.35"/>
+<circle cx="170.87" cy="333.92" r="1.1" fill="#8b949e" opacity="0.2"/>
+<circle cx="168.23" cy="315.10" r="3.6" fill="#8b949e" opacity="0.4" filter="url(#glow)"><animate attributeName="opacity" values="1;0.4;0.4" keyTimes="0;0.6;1" dur="10.00s" begin="-3.417s" repeatCount="indefinite"/></circle>
+<text x="159.2" y="314.1" font-size="10" font-weight="bold" text-anchor="end" class="txt">TES187</text>
+<text x="159.2" y="325.1" font-size="8" text-anchor="end" class="dim">13D</text>
 </g>
 <g>
-<circle cx="130.53" cy="245.21" r="4" fill="none" stroke="#e34c26" stroke-width="1.2" opacity="0"><animate attributeName="r" values="4;18;18" keyTimes="0;0.2;1" dur="10.00s" begin="-2.278s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.2;1" dur="10.00s" begin="-2.278s" repeatCount="indefinite"/></circle>
-<line x1="130.53" y1="245.21" x2="122.75" y2="252.99" stroke="#e34c26" stroke-width="1" opacity="0.6"/>
-<circle cx="135.48" cy="240.26" r="1.7" fill="#e34c26" opacity="0.5"/>
-<circle cx="139.72" cy="236.02" r="1.4" fill="#e34c26" opacity="0.35"/>
-<circle cx="143.97" cy="231.77" r="1.1" fill="#e34c26" opacity="0.2"/>
-<circle cx="130.53" cy="245.21" r="3.6" fill="#e34c26" opacity="0.4" filter="url(#glow)"><animate attributeName="opacity" values="1;0.4;0.4" keyTimes="0;0.6;1" dur="10.00s" begin="-2.278s" repeatCount="indefinite"/></circle>
-<text x="121.5" y="244.2" font-size="10" font-weight="bold" text-anchor="end" class="txt">ELI807</text>
-<text x="121.5" y="255.2" font-size="8" text-anchor="end" class="dim">33D</text>
+<circle cx="130.36" cy="245.19" r="4" fill="none" stroke="#e34c26" stroke-width="1.2" opacity="0"><animate attributeName="r" values="4;18;18" keyTimes="0;0.2;1" dur="10.00s" begin="-2.278s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.2;1" dur="10.00s" begin="-2.278s" repeatCount="indefinite"/></circle>
+<line x1="130.36" y1="245.19" x2="122.58" y2="252.96" stroke="#e34c26" stroke-width="1" opacity="0.6"/>
+<circle cx="135.31" cy="240.24" r="1.7" fill="#e34c26" opacity="0.5"/>
+<circle cx="139.55" cy="235.99" r="1.4" fill="#e34c26" opacity="0.35"/>
+<circle cx="143.80" cy="231.75" r="1.1" fill="#e34c26" opacity="0.2"/>
+<circle cx="130.36" cy="245.19" r="3.6" fill="#e34c26" opacity="0.4" filter="url(#glow)"><animate attributeName="opacity" values="1;0.4;0.4" keyTimes="0;0.6;1" dur="10.00s" begin="-2.278s" repeatCount="indefinite"/></circle>
+<text x="121.4" y="244.2" font-size="10" font-weight="bold" text-anchor="end" class="txt">ELI807</text>
+<text x="121.4" y="255.2" font-size="8" text-anchor="end" class="dim">33D</text>
 </g>
 <g>
-<circle cx="252.21" cy="135.36" r="4" fill="none" stroke="#3572A5" stroke-width="1.2" opacity="0"><animate attributeName="r" values="4;18;18" keyTimes="0;0.2;1" dur="10.00s" begin="-9.972s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.2;1" dur="10.00s" begin="-9.972s" repeatCount="indefinite"/></circle>
-<line x1="252.21" y1="135.36" x2="241.27" y2="136.51" stroke="#3572A5" stroke-width="1" opacity="0.6"/>
-<circle cx="259.17" cy="134.63" r="1.7" fill="#3572A5" opacity="0.5"/>
-<circle cx="265.14" cy="134.00" r="1.4" fill="#3572A5" opacity="0.35"/>
-<circle cx="271.11" cy="133.37" r="1.1" fill="#3572A5" opacity="0.2"/>
-<circle cx="252.21" cy="135.36" r="3.6" fill="#3572A5" opacity="0.4" filter="url(#glow)"><animate attributeName="opacity" values="1;0.4;0.4" keyTimes="0;0.6;1" dur="10.00s" begin="-9.972s" repeatCount="indefinite"/></circle>
-<text x="261.2" y="134.4" font-size="10" font-weight="bold" text-anchor="start" class="txt">AVI671</text>
-<text x="261.2" y="145.4" font-size="8" text-anchor="start" class="dim">41D</text>
+<circle cx="252.21" cy="135.22" r="4" fill="none" stroke="#3572A5" stroke-width="1.2" opacity="0"><animate attributeName="r" values="4;18;18" keyTimes="0;0.2;1" dur="10.00s" begin="-9.972s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.2;1" dur="10.00s" begin="-9.972s" repeatCount="indefinite"/></circle>
+<line x1="252.21" y1="135.22" x2="241.27" y2="136.37" stroke="#3572A5" stroke-width="1" opacity="0.6"/>
+<circle cx="259.17" cy="134.49" r="1.7" fill="#3572A5" opacity="0.5"/>
+<circle cx="265.14" cy="133.86" r="1.4" fill="#3572A5" opacity="0.35"/>
+<circle cx="271.11" cy="133.23" r="1.1" fill="#3572A5" opacity="0.2"/>
+<circle cx="252.21" cy="135.22" r="3.6" fill="#3572A5" opacity="0.4" filter="url(#glow)"><animate attributeName="opacity" values="1;0.4;0.4" keyTimes="0;0.6;1" dur="10.00s" begin="-9.972s" repeatCount="indefinite"/></circle>
+<text x="261.2" y="134.2" font-size="10" font-weight="bold" text-anchor="start" class="txt">AVI671</text>
+<text x="261.2" y="145.2" font-size="8" text-anchor="start" class="dim">42D</text>
 </g>
 <g>
-<circle cx="416.97" cy="270.75" r="4" fill="none" stroke="#555555" stroke-width="1.2" opacity="0"><animate attributeName="r" values="4;18;18" keyTimes="0;0.2;1" dur="10.00s" begin="-7.417s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.2;1" dur="10.00s" begin="-7.417s" repeatCount="indefinite"/></circle>
-<line x1="416.97" y1="270.75" x2="408.93" y2="263.25" stroke="#555555" stroke-width="1" opacity="0.6"/>
-<circle cx="422.09" cy="275.52" r="1.7" fill="#555555" opacity="0.5"/>
-<circle cx="426.48" cy="279.62" r="1.4" fill="#555555" opacity="0.35"/>
-<circle cx="430.87" cy="283.71" r="1.1" fill="#555555" opacity="0.2"/>
-<circle cx="416.97" cy="270.75" r="3.6" fill="#555555" opacity="0.4" filter="url(#glow)"><animate attributeName="opacity" values="1;0.4;0.4" keyTimes="0;0.6;1" dur="10.00s" begin="-7.417s" repeatCount="indefinite"/></circle>
+<circle cx="417.00" cy="270.75" r="4" fill="none" stroke="#555555" stroke-width="1.2" opacity="0"><animate attributeName="r" values="4;18;18" keyTimes="0;0.2;1" dur="10.00s" begin="-7.417s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.2;1" dur="10.00s" begin="-7.417s" repeatCount="indefinite"/></circle>
+<line x1="417.00" y1="270.75" x2="408.96" y2="263.25" stroke="#555555" stroke-width="1" opacity="0.6"/>
+<circle cx="422.12" cy="275.53" r="1.7" fill="#555555" opacity="0.5"/>
+<circle cx="426.51" cy="279.62" r="1.4" fill="#555555" opacity="0.35"/>
+<circle cx="430.90" cy="283.71" r="1.1" fill="#555555" opacity="0.2"/>
+<circle cx="417.00" cy="270.75" r="3.6" fill="#555555" opacity="0.4" filter="url(#glow)"><animate attributeName="opacity" values="1;0.4;0.4" keyTimes="0;0.6;1" dur="10.00s" begin="-7.417s" repeatCount="indefinite"/></circle>
 <text x="426.0" y="269.8" font-size="10" font-weight="bold" text-anchor="start" class="txt">SOL498</text>
 <text x="426.0" y="280.8" font-size="8" text-anchor="start" class="dim">6MO</text>
 </g>
 <g>
-<circle cx="365.00" cy="385.33" r="4" fill="none" stroke="#3572A5" stroke-width="1.2" opacity="0"><animate attributeName="r" values="4;18;18" keyTimes="0;0.2;1" dur="10.00s" begin="-6.194s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.2;1" dur="10.00s" begin="-6.194s" repeatCount="indefinite"/></circle>
-<line x1="365.00" y1="385.33" x2="375.27" y2="381.39" stroke="#3572A5" stroke-width="1" opacity="0.6"/>
-<circle cx="358.47" cy="387.84" r="1.7" fill="#3572A5" opacity="0.5"/>
-<circle cx="352.87" cy="389.99" r="1.4" fill="#3572A5" opacity="0.35"/>
-<circle cx="347.27" cy="392.14" r="1.1" fill="#3572A5" opacity="0.2"/>
-<circle cx="365.00" cy="385.33" r="3.6" fill="#3572A5" opacity="0.4" filter="url(#glow)"><animate attributeName="opacity" values="1;0.4;0.4" keyTimes="0;0.6;1" dur="10.00s" begin="-6.194s" repeatCount="indefinite"/></circle>
+<circle cx="365.02" cy="385.35" r="4" fill="none" stroke="#3572A5" stroke-width="1.2" opacity="0"><animate attributeName="r" values="4;18;18" keyTimes="0;0.2;1" dur="10.00s" begin="-6.194s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.2;1" dur="10.00s" begin="-6.194s" repeatCount="indefinite"/></circle>
+<line x1="365.02" y1="385.35" x2="375.29" y2="381.41" stroke="#3572A5" stroke-width="1" opacity="0.6"/>
+<circle cx="358.49" cy="387.86" r="1.7" fill="#3572A5" opacity="0.5"/>
+<circle cx="352.89" cy="390.01" r="1.4" fill="#3572A5" opacity="0.35"/>
+<circle cx="347.29" cy="392.16" r="1.1" fill="#3572A5" opacity="0.2"/>
+<circle cx="365.02" cy="385.35" r="3.6" fill="#3572A5" opacity="0.4" filter="url(#glow)"><animate attributeName="opacity" values="1;0.4;0.4" keyTimes="0;0.6;1" dur="10.00s" begin="-6.194s" repeatCount="indefinite"/></circle>
 <text x="374.0" y="384.3" font-size="10" font-weight="bold" text-anchor="start" class="txt">IAL468</text>
 <text x="374.0" y="395.3" font-size="8" text-anchor="start" class="dim">6MO</text>
 </g>
@@ -191,7 +191,7 @@
 <rect x="520" y="210" width="336" height="54" rx="4" fill="#0d1a14" stroke="#16402b"/>
 <rect x="520" y="210" width="4" height="54" rx="2" fill="#3572A5"/>
 <text x="536" y="231" font-size="15" font-weight="bold" class="hi">AVI671</text>
-<text x="846" y="231" font-size="11" text-anchor="end" class="dim">LAST COMMIT 41D AGO</text>
+<text x="846" y="231" font-size="11" text-anchor="end" class="dim">LAST COMMIT 42D AGO</text>
 <text x="536" y="247" font-size="11" class="txt">aviation-radar</text>
 <circle cx="540" cy="256" r="3" fill="#3572A5"/>
 <text x="548" y="259" font-size="10" class="dim">Python  ·  ★ 0</text>
